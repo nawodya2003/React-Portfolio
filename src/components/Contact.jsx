@@ -33,9 +33,9 @@ const Contact = () => {
           <p>Let&apos;s work together</p>
         </div>
 
-        <div className="contact-content">
+        {/* <div className="contact-content"> */}
           <div className="contact-info" data-aos="fade-right">
-            <h3>Get in Touch</h3>
+            {/* <h3>Get in Touch</h3> */}
             <p>
               Have a project in mind? Feel free to reach out.
               I&apos;m always open to discussing new ideas and opportunities.
@@ -89,7 +89,7 @@ const Contact = () => {
             )}
           </form> */}
         </div>
-      </div>
+      {/* </div> */}
     </section>
   )
 }

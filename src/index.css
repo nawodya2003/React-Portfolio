@@ -15,7 +15,7 @@
   --radius: 12px;
   --radius-sm: 8px;
   --transition: 0.3s ease;
-  --sans: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --sans: 'Times New Roman', Times, serif;
   --max-width: 1200px;
 
   font: 18px/1.6 var(--sans);

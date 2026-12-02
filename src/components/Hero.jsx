@@ -5,12 +5,13 @@ import AOS from 'aos'
 import 'aos/dist/aos.css'
 import { useEffect } from 'react'
 import profileImg from '../assets/profile.jpg'
+import { projects } from '../data/projects'
 
 const Hero = () => {
   useEffect(() => { AOS.init({ duration: 800, once: true }) }, [])
 
   const stats = [
-    { number: '10+', label: 'Projects Done' }
+    { number: projects.length, label: 'Projects Done' }
   ]
 
   return (
