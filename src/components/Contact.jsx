@@ -54,7 +54,7 @@ const Contact = () => {
             </div>
           </div>
 
-          <form className="contact-form" onSubmit={handleSubmit} data-aos="fade-left">
+          {/* <form className="contact-form" onSubmit={handleSubmit} data-aos="fade-left">
             <input
               type="text"
               name="name"
@@ -87,7 +87,7 @@ const Contact = () => {
             {status === 'error' && (
               <div className="submit-msg error">Failed to send. Try again.</div>
             )}
-          </form>
+          </form> */}
         </div>
       </div>
     </section>
